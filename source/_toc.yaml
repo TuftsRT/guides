@@ -142,6 +142,10 @@ subtrees:
               - file: ai/ai-tools/index
                 subtrees:
                   - entries:
+                      - file: ai/ai-tools/research-chatbot/index
+                        subtrees:
+                          - entries:
+                              - glob: ai/ai-tools/research-chatbot/*
                       - glob: ai/ai-tools/*
               - file: ai/python/index
                 subtrees:
