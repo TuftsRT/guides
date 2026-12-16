@@ -12,7 +12,7 @@ AICR is intended for production research **on AI** or research that **makes exte
 
 - Requests must come from a **Tufts University faculty member**. Lab members are added to the faculty member's project.
 - All users must have a [Tufts HPC Cluster account](access/10-account-request.md) and demonstrated proficiency on the Tufts HPC Cluster.
-- All users must meet the AICR eligibility requirements in [Requesting Access][aicr-request]. AICR is currently open to initial alpha and beta-test users.
+- **2BModified**: All users must meet the AICR eligibility requirements in [Requesting Access][aicr-request]. AICR is currently open to initial alpha and beta-test users.
 
 ## How to Request
 
@@ -29,8 +29,8 @@ RT evaluates requests based on GPU need, fit for AICR, computational readiness, 
 ## Storage
 
 - Each user receives Home and Scratch space as described in [AICR Files and Filesystem][aicr-files].
-- Each project may request a Work folder. Faculty may apply their **no-cost Tier 1 storage quota** toward AICR Work storage. The no-cost quota is **10 TB in total** shared between Tufts Tier 1 storage and AICR Work storage; combined storage beyond 10 TB is charged at **$85 per TB per year**.
-- Data can be moved between the Tufts HPC Cluster and AICR with Globus; see [Transferring Data with Globus](aicr-globus.md).
+- Each project may request a Work folder. Faculty may apply their Tufts **no-cost Tier 1 storage quota** toward AICR Work storage. The no-cost quota is **10 TB in total** shared between Tufts Tier 1 storage and AICR Work storage; combined storage beyond 10 TB is charged at **$85 per TB per year**.
+- Data can be moved between the Tufts HPC Cluster and AICR with Globus; see [Transferring Data on AICR][aicr-transfer].
 
 ## Usage Policy
 
@@ -48,3 +48,4 @@ RT evaluates requests based on GPU need, fit for AICR, computational readiness, 
 [aicr-getting-started]: https://docs.aicr.ai/getting-started/
 [aicr-request]: https://docs.aicr.ai/request-access/
 [aicr-system]: https://docs.aicr.ai/system-description/
+[aicr-transfer]: https://docs.aicr.ai/files/transferring-data/
