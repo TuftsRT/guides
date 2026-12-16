@@ -29,11 +29,13 @@ RT evaluates requests based on GPU need, fit for AICR, computational readiness, 
 ## Storage
 
 - Each user receives Home and Scratch space as described in [AICR Files and Filesystem][aicr-files].
+
 | Storage | Path | Quota | Backup | Purpose |
 |---|---|---|---|---|
 | Home | `/home/<aicr_username>` | 100 GiB | Snapshots kept for 7 days | Important files and software |
 | Scratch | `/scratch/<aicr_username>/` | 10 TiB | No snapshots | Temporary files for running jobs |
 | Work | `/work/<aicr_institution>/<aicr_groupname>/` | Varies by project | Snapshots kept for 7 days | Shared project data |
+
 - Each project may request a Work folder. Faculty may apply their Tufts **no-cost Tier 1 storage quota** toward AICR Work storage. The no-cost quota is **10 TB in total** shared between Tufts Tier 1 storage and AICR Work storage; combined storage beyond 10 TB is charged at **$85 per TB per year**.
 - Data can be moved between the Tufts HPC Cluster and AICR with Globus; see [Transferring Data on AICR][aicr-transfer].
 
