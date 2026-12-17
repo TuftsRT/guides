@@ -73,5 +73,8 @@
     "utln",
     "vscodecli",
     "xfer"
+  ],
+  "githubPullRequests.ignoredPullRequestBranches": [
+    "main"
   ]
 }
