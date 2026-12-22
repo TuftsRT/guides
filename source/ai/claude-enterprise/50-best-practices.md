@@ -4,7 +4,7 @@ For Tufts faculty, staff and students using Claude Code.
 
 ## 1. Use your Tufts account, not a personal one
 
-- **Use the Tufts Claude license for all Tufts work.** Sign in with your tufts.edu email and choose the Tufts organization. Claude Code is included with Tufts Premium seats. If you have a Standard seat and need Claude Code, contact <kyle.monahan@tufts.edu>.
+- **Use the Tufts Claude license for all Tufts work.** Sign in with your tufts.edu email and choose the Tufts organization. Claude Code is included with Tufts Premium seats. If you have a Standard seat and need Claude Code, contact <datalab-support@elist.tufts.edu>.
 - **Don't use free or personal Claude accounts (Free, Pro or Max) for Tufts work.** Anthropic's consumer terms cover those accounts, not Tufts' agreement. When the "help improve Claude" setting is on, your chats and Claude Code sessions on a personal account can be used to train future models and kept for up to five years. The Tufts license is under Anthropic's commercial terms, which don't use your data for model training by default.
 - **Check which account you're using.** In Claude Code, run `/status` to see your account and organization. If it shows a personal account, run `/logout` and then `/login` with your Tufts account.
 

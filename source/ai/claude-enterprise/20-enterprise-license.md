@@ -2,7 +2,7 @@
 
 Tufts licenses Claude from Anthropic through the Tufts Enterprise License. One shared license gives access to three related products: Claude, Claude Cowork, and Claude Code. The Enterprise License is managed by Tufts and does not use your data to train Anthropic's models.
 
-The license comes with data handling rules. You may use public data with Claude. Confidential and Restricted data may require review through the AI Usage Review Form before you use them. Check your dataset's classification before uploading anything.
+The license comes with data handling rules. You may use public data with Claude. Confidential and Restricted data may require review through the AI Usage Review Form before you use them. Check your dataset's classification before uploading anything. For more information, see [Guidance for Using AI at Tufts.](https://it.tufts.edu/ai/guidance-using-ai-tufts)
 
 ## Why use the Enterprise License instead of an individual account?
 
