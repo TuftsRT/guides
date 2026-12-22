@@ -55,10 +55,14 @@ Cowork and Claude Code can read and change files on your computer, so they need 
 - Review changes before you keep them, and keep your work under version control or backed up.
 - Read Anthropic's guide to [using Cowork safely](https://support.claude.com/en/articles/13364135-using-cowork-safely).
 
-## Claude and Research Technology's AI Tools
+## Other AI Tools
+
+Depending on your needs, Claude may or may not be your first choice. You may also consider the following options for AI tools available at Tufts. For more information, see the [Tufts TTS guide to AI Tools.](https://it.tufts.edu/ai/generative-ai-tools)
+
+### Tufts HPC AI Tools
 
 Research Technology also runs open-source AI models on the Tufts HPC cluster, through the [Research Chatbot](../ai-tools/ollama-owui.md) and the [LLM API](../ai-tools/serve-llm-api.md). Those models run entirely on Tufts hardware. Consider them when your data must stay on Tufts systems.
 
-## Copilot
+### Copilot
 
 Tufts users may also use Microsoft Copilot with a Tufts license. This may include both chat and agentic capabilities, depending on the level of the user's license. This may be particularly useful for users who want AI capabilities integrated with their Microsoft 365 account (including Outlook, Teams, and Office Suite). For more information, see the Tufts Technology Service page on [Microsoft Copilot](https://it.tufts.edu/guides/microsoft-copilot).
