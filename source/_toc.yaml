@@ -143,6 +143,10 @@ subtrees:
                 subtrees:
                   - entries:
                       - glob: ai/ai-tools/*
+              - file: ai/claude-enterprise/index
+                subtrees:
+                  - entries:
+                      - glob: ai/claude-enterprise/*
               - file: ai/python/index
                 subtrees:
                   - entries:

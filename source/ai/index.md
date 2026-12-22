@@ -18,6 +18,10 @@ grid-columns: 1
   content: "Install and configure Claude and ChatGPT on your own computer, and learn which research data is appropriate for each."
   link: "getting-started/index.html"
 
+- header: "{fas}`book` Claude at Tufts"
+  content: "Use Claude, Cowork, and Claude Code through the Tufts Enterprise Education License."
+  link: "claude-enterprise/index.html"
+
 - header: "{fas}`book` Python"
   content: "Learn how to create a Python setup and build a workflow that works for your research."
   link: "python/index.html"
