@@ -58,7 +58,9 @@ Type `/help` in a session to see available commands.
 
 ## Choose a Permission Mode
 
-In the Code tab, VS Code, and the command line, the permission mode controls whether Claude asks before it edits files or runs commands. While you're learning the tool or working with important data, use **Manual** mode so Claude asks first. VS Code starts new conversations in auto mode, so switch modes before you begin. On the command line, press `Shift+Tab` to switch.
+In the Code tab, VS Code, and the command line, the permission mode controls whether Claude asks before it edits files or runs commands. While you're learning the tool or working with important data, use **Manual** mode so Claude asks first. VS Code starts new conversations in auto mode, so switch modes before you begin. On the command line, press `Shift+Tab` to switch. (Note that depending on your user and organizational security settings, auto mode may be disabled by default.)
+
+For more information, see the [official documentation on permission modes.](https://code.claude.com/docs/en/permission-modes)
 
 ## More Information and Tutorials
 
